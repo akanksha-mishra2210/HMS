@@ -1,0 +1,833 @@
+WARNING - 2026-06-01 07:34:58 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:04:31 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:04:33 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-01 10:04:34 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'test', 3306, '', 0)
+#1 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 E:\practice\XAMPP\htdocs\HMS\app\Controllers\Login.php(34): CodeIgniter\Database\BaseConnection->query('insert into use...')
+#4 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+#5 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#6 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 E:\practice\XAMPP\htdocs\HMS\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 E:\practice\XAMPP\htdocs\HMS\app\Controllers\Login.php(34): CodeIgniter\Database\BaseConnection->query('insert into use...')
+#3 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+#4 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#5 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#7 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 E:\practice\XAMPP\htdocs\HMS\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+CRITICAL - 2026-06-01 10:04:34 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: insertusers]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Controllers\Login.php(34): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 3 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 4 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:07:17 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-01 10:07:18 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'test', 3306, '', 0)
+#1 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 E:\practice\XAMPP\htdocs\HMS\app\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into use...')
+#4 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+#5 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#6 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 E:\practice\XAMPP\htdocs\HMS\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 E:\practice\XAMPP\htdocs\HMS\app\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into use...')
+#3 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+#4 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#5 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#7 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 E:\practice\XAMPP\htdocs\HMS\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+CRITICAL - 2026-06-01 10:07:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: insertusers]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 3 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 4 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:07:19 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-01 10:07:19 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'test', 3306, '', 0)
+#1 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 E:\practice\XAMPP\htdocs\HMS\app\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into use...')
+#4 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+#5 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#6 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 E:\practice\XAMPP\htdocs\HMS\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 E:\practice\XAMPP\htdocs\HMS\app\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into use...')
+#3 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+#4 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#5 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#7 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 E:\practice\XAMPP\htdocs\HMS\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+CRITICAL - 2026-06-01 10:07:19 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: insertusers]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 3 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 4 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:10:06 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-01 10:10:07 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'test', 3306, '', 0)
+#1 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 E:\practice\XAMPP\htdocs\HMS\app\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into use...')
+#4 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+#5 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#6 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 E:\practice\XAMPP\htdocs\HMS\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 E:\practice\XAMPP\htdocs\HMS\app\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into use...')
+#3 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+#4 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#5 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#7 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 E:\practice\XAMPP\htdocs\HMS\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+CRITICAL - 2026-06-01 10:10:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: insertusers]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 3 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 4 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:10:15 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-01 10:10:15 --> Table 'test.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 4 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 10:10:15 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'test.users' doesn't exist
+[Method: GET, Route: insertusers]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 10:10:15 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'test.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 3 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 10:10:15 --> [Caused by] mysqli_sql_exception: Table 'test.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 4 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:10:31 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-01 10:10:31 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'test', 3306, '', 0)
+#1 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 E:\practice\XAMPP\htdocs\HMS\app\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into use...')
+#4 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+#5 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#6 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 E:\practice\XAMPP\htdocs\HMS\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in E:\practice\XAMPP\htdocs\HMS\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 E:\practice\XAMPP\htdocs\HMS\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 E:\practice\XAMPP\htdocs\HMS\app\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into use...')
+#3 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+#4 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#5 E:\practice\XAMPP\htdocs\HMS\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#7 E:\practice\XAMPP\htdocs\HMS\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 E:\practice\XAMPP\htdocs\HMS\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+CRITICAL - 2026-06-01 10:10:31 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: insertusers]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 3 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 4 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:10:38 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-01 10:10:38 --> Table 'test.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 4 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 10:10:38 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'test.users' doesn't exist
+[Method: GET, Route: insertusers]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 10:10:38 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'test.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 3 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 10:10:38 --> [Caused by] mysqli_sql_exception: Table 'test.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 4 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:18:21 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-01 10:18:22 --> Unknown column 'phone' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 4 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 10:18:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'phone' in 'field list'
+[Method: GET, Route: insertusers]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 10:18:22 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'phone' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 3 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 10:18:22 --> [Caused by] mysqli_sql_exception: Unknown column 'phone' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 4 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query('insert into users (name,phone,email) values (\'Akanksha\',\'998899789\',\'akanksha@gmail.com\')')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:20:29 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:21:38 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:22:19 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:22:57 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 10:22:57 --> ArgumentCountError: Too few arguments to function CodeIgniter\Database\BaseConnection::query(), 0 passed in E:\practice\XAMPP\htdocs\HMS\app\Controllers\Login.php on line 35 and at least 1 expected
+[Method: GET, Route: insertusers]
+in SYSTEMPATH\Database\BaseConnection.php on line 790.
+ 1 APPPATH\Controllers\Login.php(35): CodeIgniter\Database\BaseConnection->query()
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->insertuser()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:23:44 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:24:14 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:24:21 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:32:42 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-01 10:32:42 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'aupdate users set name='Akanksha Mishra' where id=1' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('aupdate users set name=\'Akanksha Mishra\' where id=1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('aupdate users set name=\'Akanksha Mishra\' where id=1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('aupdate users set name=\'Akanksha Mishra\' where id=1')
+ 4 APPPATH\Controllers\Login.php(38): CodeIgniter\Database\BaseConnection->query('aupdate users set name=\'Akanksha Mishra\' where id=1')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->updateuser()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 10:32:42 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'aupdate users set name='Akanksha Mishra' where id=1' at line 1
+[Method: GET, Route: updateusers]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Login.php(38): CodeIgniter\Database\BaseConnection->query('aupdate users set name=\'Akanksha Mishra\' where id=1')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->updateuser()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 10:32:42 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'aupdate users set name='Akanksha Mishra' where id=1' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('aupdate users set name=\'Akanksha Mishra\' where id=1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('aupdate users set name=\'Akanksha Mishra\' where id=1')
+ 3 APPPATH\Controllers\Login.php(38): CodeIgniter\Database\BaseConnection->query('aupdate users set name=\'Akanksha Mishra\' where id=1')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->updateuser()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 10:32:43 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'aupdate users set name='Akanksha Mishra' where id=1' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('aupdate users set name=\'Akanksha Mishra\' where id=1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('aupdate users set name=\'Akanksha Mishra\' where id=1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('aupdate users set name=\'Akanksha Mishra\' where id=1')
+ 4 APPPATH\Controllers\Login.php(38): CodeIgniter\Database\BaseConnection->query('aupdate users set name=\'Akanksha Mishra\' where id=1')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->updateuser()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:32:57 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:35:27 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:36:16 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:41:43 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:42:04 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:42:16 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:42:22 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:44:22 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 10:44:52 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 11:01:02 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 11:04:19 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 11:06:41 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 11:06:47 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:11:55 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 18:11:55 --> Error: Call to undefined method App\Controllers\Login::LastQuery()
+[Method: GET, Route: getusers]
+in APPPATH\Controllers\Login.php on line 67.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->getuser()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:11:56 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:12:02 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 18:12:02 --> Error: Call to undefined method App\Controllers\Login::LastQuery()
+[Method: GET, Route: getusers]
+in APPPATH\Controllers\Login.php on line 67.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->getuser()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:12:27 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 18:12:27 --> Error: Call to undefined method App\Controllers\Login::getLastQuery()
+[Method: GET, Route: getusers]
+in APPPATH\Controllers\Login.php on line 67.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->getuser()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:12:56 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:13:43 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 18:13:44 --> Error: Call to a member function where() on array
+[Method: GET, Route: getusers]
+in APPPATH\Controllers\Login.php on line 66.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->getuser()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:14:08 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:17:19 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:17:34 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:19:32 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:21:39 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 18:21:39 --> ErrorException: Undefined variable $builder
+[Method: GET, Route: getusers]
+in APPPATH\Controllers\Login.php on line 73.
+ 1 APPPATH\Controllers\Login.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $builder', 'E:\\practice\\XAMPP\\htdocs\\HMS\\app\\Controllers\\Login.php', 73)
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->getuser()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:22:18 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 18:22:18 --> ErrorException: Undefined variable $builder
+[Method: GET, Route: getusers]
+in APPPATH\Controllers\Login.php on line 73.
+ 1 APPPATH\Controllers\Login.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $builder', 'E:\\practice\\XAMPP\\htdocs\\HMS\\app\\Controllers\\Login.php', 73)
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->getuser()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:22:33 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 18:22:33 --> ErrorException: Undefined variable $data
+[Method: GET, Route: getusers]
+in APPPATH\Controllers\Login.php on line 73.
+ 1 APPPATH\Controllers\Login.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'E:\\practice\\XAMPP\\htdocs\\HMS\\app\\Controllers\\Login.php', 73)
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->getuser()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:22:59 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 18:22:59 --> ErrorException: Undefined variable $data
+[Method: GET, Route: getusers]
+in APPPATH\Controllers\Login.php on line 87.
+ 1 APPPATH\Controllers\Login.php(87): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'E:\\practice\\XAMPP\\htdocs\\HMS\\app\\Controllers\\Login.php', 87)
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->getuser()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:23:23 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:23:27 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:23:44 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:24:36 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 18:24:37 --> TypeError: CodeIgniter\Database\BaseConnection::query(): Argument #1 ($sql) must be of type string, CodeIgniter\Database\MySQLi\Builder given, called in E:\practice\XAMPP\htdocs\HMS\app\Controllers\Login.php on line 82
+[Method: GET, Route: getusers]
+in SYSTEMPATH\Database\BaseConnection.php on line 790.
+ 1 APPPATH\Controllers\Login.php(82): CodeIgniter\Database\BaseConnection->query(Object(CodeIgniter\Database\MySQLi\Builder))
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->getuser()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:26:13 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 18:26:14 --> TypeError: CodeIgniter\Database\BaseConnection::query(): Argument #1 ($sql) must be of type string, array given, called in E:\practice\XAMPP\htdocs\HMS\app\Controllers\Login.php on line 82
+[Method: GET, Route: getusers]
+in SYSTEMPATH\Database\BaseConnection.php on line 790.
+ 1 APPPATH\Controllers\Login.php(82): CodeIgniter\Database\BaseConnection->query([...])
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Login->getuser()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-06-01 18:26:34 --> [DEPRECATED] Creation of dynamic property App\Controllers\Login::$db is deprecated in APPPATH\Controllers\Login.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Login->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
